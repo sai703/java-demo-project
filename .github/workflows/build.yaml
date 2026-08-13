@@ -26,6 +26,3 @@ jobs:
 
       - name: Build application
         run: mvn clean package
-
-      - name: Run tests
-        run: mvn test
